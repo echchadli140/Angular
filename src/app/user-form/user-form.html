@@ -1,0 +1,10 @@
+<form>
+  <label>Email</label>
+  <input type="email" name="email" [(ngModel)]="email" />
+
+  <label>Nom</label>
+  <input type="text" name="nom" [(ngModel)]="nom" />
+
+  <p>Email saisi : {{ email() }}</p>
+  <p>Nom saisi : {{ nom() }}</p>
+</form>
